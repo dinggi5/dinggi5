@@ -1,7 +1,7 @@
 ## Hi, I'm Taewoon Kim
 
 Fine art photographer and developer, studying philosophy<br>
-Working across everyday apps, AI agent tools, and experiments<br>
+Working across everyday apps, AI agents, and blockchain<br>
 Learning through direct experience, trying to live simply
 
 <p>
