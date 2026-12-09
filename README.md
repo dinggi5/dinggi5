@@ -1,6 +1,6 @@
 ## Hi, I'm Taewoon Kim
 
-Fine art photographer, designer, and software developer.<br>
+Fine art photographer, Visual designer, and developer.<br>
 Working across everyday apps, AI agents, and blockchain.<br>
 Learning through direct experience, trying to live simply.
 
