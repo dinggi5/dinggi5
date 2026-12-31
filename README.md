@@ -1,6 +1,6 @@
 ## Taewoon Kim
 
-Photographer, visual designer, and software developer<br>
+Photographer, designer, developer<br>
 Everyday apps and AI agents
 
 <p>
