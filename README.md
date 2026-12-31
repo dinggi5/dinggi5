@@ -6,14 +6,3 @@ Everyday apps and AI agents
 <p>
   <a href="mailto:mail@taewoonkim.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-mail-dark.svg" /><img src="assets/btn-mail-light.svg" height="36" alt="mail@taewoonkim.com" /></picture></a>&nbsp;&nbsp;<a href="https://instagram.com/studio.scopic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-ig-dark.svg" /><img src="assets/btn-ig-light.svg" height="36" alt="@studio.scopic" /></picture></a>
 </p>
-
-### Apps
-
-- [**Pyobon**](https://github.com/dinggi5/pyobon) · Photo framing with margins and mats · iOS, Mac
-- [**Anmok**](https://github.com/dinggi5/anmok) · Taste collection and writing · iOS
-- [**JandiJandi**](https://github.com/dinggi5/jandijandi) · Daily habit calendar · iOS
-- [**Chagokchagok**](https://github.com/dinggi5/chagokchagok) · Album listening tracker · iOS
-
-### Agent
-
-- [**Kura**](https://github.com/dinggi5/kura) · Local Base wallet for AI agents · macOS
