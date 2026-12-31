@@ -11,7 +11,7 @@ Everyday apps and AI agents
 
 - [**Pyobon**](https://github.com/dinggi5/pyobon) · Photo framing with margins and mats · iOS, Mac
 - [**Anmok**](https://github.com/dinggi5/anmok) · Taste collection and writing · iOS
-- [**JandiJandi**](https://github.com/dinggi5/jandijandi) · Daily habit calendar · iOS, Android
+- [**JandiJandi**](https://github.com/dinggi5/jandijandi) · Daily habit calendar · iOS
 - [**Chagokchagok**](https://github.com/dinggi5/chagokchagok) · Album listening tracker · iOS
 
 ### Agent
