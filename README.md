@@ -4,7 +4,7 @@ Photographer, visual designer, and software developer<br>
 Everyday apps and AI agents
 
 <p>
-  <a href="mailto:mail@taewoonkim.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" height="36" alt="mail@taewoonkim.com" /></picture></a>&nbsp;&nbsp;<a href="https://instagram.com/scopic.studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-instagram-dark.svg" /><img src="assets/btn-instagram-light.svg" height="36" alt="@scopic.studio" /></picture></a>
+  <a href="mailto:mail@taewoonkim.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" height="36" alt="mail@taewoonkim.com" /></picture></a>&nbsp;&nbsp;<a href="https://instagram.com/studio.scopic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-instagram-dark.svg" /><img src="assets/btn-instagram-light.svg" height="36" alt="@studio.scopic" /></picture></a>
 </p>
 
 ### Apps
